@@ -1,0 +1,10 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+#Claude settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store
